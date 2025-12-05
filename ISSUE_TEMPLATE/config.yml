@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Team Discussion
+    url: https://github.com/orgs/1st-Naga-City-Mayoral-Hackathon/discussions
+    about: For general questions and team discussions
+  - name: 📖 Project Documentation
+    url: https://github.com/1st-Naga-City-Mayoral-Hackathon/.github
+    about: View our project documentation and guidelines
